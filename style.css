@@ -1,0 +1,31 @@
+.stac-settings {
+    margin: 0.5em 0;
+    padding: 0.6em;
+    border: 1px solid var(--SmartThemeBorderColor, #777);
+    border-radius: 8px;
+}
+.stac-settings > summary {
+    cursor: pointer;
+    font-weight: 700;
+    padding: 0.35em;
+}
+.stac-body { padding: 0.5em 0.25em; }
+.stac-note {
+    opacity: 0.8;
+    font-size: 0.9em;
+    margin: 0.25em 0 0.75em;
+}
+.stac-heading {
+    font-weight: 700;
+    margin: 0.85em 0 0.35em;
+    border-bottom: 1px solid var(--SmartThemeBorderColor, #777);
+    padding-bottom: 0.25em;
+}
+.stac-row {
+    display: flex;
+    align-items: center;
+    gap: 0.55em;
+    padding: 0.3em 0;
+    cursor: pointer;
+}
+.stac-row input { flex: 0 0 auto; }
