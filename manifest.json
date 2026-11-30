@@ -1,5 +1,5 @@
 {
-  "display_name": "ST Anti-Censorship v3.0",
+  "display_name": "ST Anti-Censorship v3.0.1",
   "loading_order": 10,
   "requires": [],
   "optional": [],
@@ -7,7 +7,7 @@
   "js": "index.js",
   "css": "style.css",
   "author": "4229948gsj",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "homePage": "https://github.com/4229948gsj/ST-Anti-Censorship",
   "auto_update": true
 }
